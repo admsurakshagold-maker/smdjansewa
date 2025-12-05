@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMD Jan Sewa - Nimbahera | Loan, Krishi, Mobile-TV</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'Segoe UI',sans-serif;line-height:1.7;color:#333;background:#f8fafc}
+        header{background:linear-gradient(135deg,#1e40af,#3b82f6);color:white;padding:1rem 0;position:fixed;width:100%;top:0;z-index:1000;box-shadow:0 6px 20px rgba(0,0,0,0.3)}
+        .container{width:92%;max-width:1250px;margin:0 auto}
+        .nav{display:flex;justify-content:space-between;align-items:center}
+        .logo{font-size:2.4rem;font-weight:bold}
+        .nav a{color:white;text-decoration:none;font-weight:500;font-size:1.1rem}
+        .hero{background:linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),url('https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?q=80&w=2070') center/cover;height:100vh;display:flex;align-items:center;text-align:center;color:white}
+        .hero h1{font-size:4.2rem;margin-bottom:1rem}
+        .hero p{font-size:1.7rem}
+        .wa-btn{background:#25d366;color:white;padding:18px 45px;border-radius:60px;font-size:1.6rem;margin-top:2rem;display:inline-block;box-shadow:0 10px 30px rgba(37,211,102,0.4);animation:pulse 2s infinite}
+        .wa-btn:hover{background:#128c7e;transform:scale(1.07)}
+        @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,0.7)}70%{box-shadow:0 0 0 20px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+        section{padding:100px 0}
+        .section-title{text-align:center;font-size:3rem;margin-bottom:4rem;color:#1e40af;position:relative}
+        .section-title::after{content:'';width:100px;height:5px;background:#f59e0b;display:block;margin:20px auto;border-radius:5px}
+        
+        .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2.5rem}
+        .card{background:white;padding:3rem;border-radius:20px;box-shadow:0 15px 40px rgba(0,0,0,0.12);text-align:center;transition:.4s}
+        .card:hover{transform:translateY(-15px);box-shadow:0 25px 50px rgba(0,0,0,0.2)}
+        .card i{font-size:5rem;color:#3b82f6;margin-bottom:1.5rem}
+        
+        .gold-table{width:100%;border-collapse:collapse;margin:2rem 0}
+        .gold-table th{background:#1e40af;color:white;padding:15px}
+        .gold-table td{padding:15px;border:1px solid #ddd;text-align:center}
+        
+        .emi-box{background:#f0f9ff;padding:3rem;border-radius:20px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,0.1)}
+        .emi-box input, .emi-box button{width:100%;padding:15px;margin:10px 0;border-radius:10px;border:1px solid #ccc;font-size:1.2rem}
+        #result{font-size:2.2rem;font-weight:bold;color:#1e40af;margin-top:20px}
+        
+        .floating-wa{position:fixed;bottom:25px;right:25px;background:#25d366;color:white;width:70px;height:70px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:3.2rem;box-shadow:0 10px 30px rgba(0,0,0,0.4);z-index:9999;animation:pulse 2s infinite}
+        footer{background:#1e40af;color:white;text-align:center;padding:3rem 0}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav">
+        <div class="logo">SMD Jan Sewa</div>
+        <div>
+            <a href="tel:+917240374755" style="margin:0 20px"><i class="fas fa-phone"></i> +91 72403 74755</a>
+            <a href="https://wa.me/917240374755" style="background:#25d366;padding:10px 20px;border-radius:30px"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>SMD Jan Sewa</h1>
+        <p>Nimbahera में सबसे भरोसेमंद नाम<br>लोन • कृषि सामान • मोबाइल-टीवी-फ्रिज • गोल्ड लोन</p>
+        <a href="https://wa.me/917240374755?text=नमस्ते%20भाई%20मुझे%20जानकारी%20चाहिए" class="wa-btn">
+            <i class="fab fa-whatsapp"></i> अभी WhatsApp करें
+        </a>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2 class="section-title">हमारी सेवाएँ</h2>
+        <div class="services">
+            <div class="card">
+                <i class="fas fa-rupee-sign"></i>
+                <h3>सभी प्रकार के लोन</h3>
+                <p>पर्सनल • बिजनेस • व्हीकल • होम लोन<br>8.5% से ब्याज ⋅ 2 घंटे में अप्रूवल</p>
+                <a href="https://wa.me/917240374755?text=मुझे%20लोन%20चाहिए" class="wa-btn" style="padding:14px 30px;font-size:1.3rem;margin-top:15px">लोन के लिए WhatsApp</a>
+            </div>
+            <div class="card">
+                <i class="fas fa-tractor"></i>
+                <h3>कृषि उत्पाद</h3>
+                <p>बीज, खाद, कीटनाशक, पंप, ट्रैक्टर, ड्रिप<br>किसान क्रेडिट कार्ड भी</p>
+                <a href="https://wa.me/917240374755?text=कृषि%20सामान%20का%20रेट%20बताइए" class="wa-btn" style="padding:14px 30px;font-size:1.3rem;margin-top:15px">रेट जानें</a>
+            </div>
+            <div class="card">
+                <i class="fas fa-tv"></i>
+                <h3>मोबाइल • टीवी • फ्रिज</h3>
+                <p>जीरो डाउनपेमेंट • 3-24 महीने EMI<br>सभी ब्रांड उपलब्ध</p>
+                <a href="https://wa.me/917240374755?text=EMI%20वाला%20सामान%20दिखाइए" class="wa-btn" style="padding:14px 30px;font-size:1.3rem;margin-top:15px">ऑफर देखें</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section style="background:#f0f9ff">
+    <div class="container">
+        <h2 class="section-title">आज का गोल्ड लोन रेट</h2>
+        <table class="gold-table">
+            <tr><th>सोने की क्वालिटी</th><th>प्रति ग्राम रेट</th><th>मैक्सिमम लोन</th></tr>
+            <tr><td>22 कैरेट</td><td>₹6,800/ग्राम</td><td>₹6,100/ग्राम</td></tr>
+            <tr><td>20 कैरेट</td><td>₹6,200/ग्राम</td><td>₹5,500/ग्राम</td></tr>
+            <tr><td>18 कैरेट</td><td>₹5,600/ग्राम</td><td>₹5,000/ग्राम</td></tr>
+        </table>
+        <center><a href="https://wa.me/917240374755?text=गोल्ड%20लोन%20के%20लिए%20आ रहा%20हूँ" class="wa-btn" style="margin-top:20px">गोल्ड लोन के लिए WhatsApp करें</a></center>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2 class="section-title">EMI कैलकुलेटर</h2>
+        <div class="emi-box">
+            <input type="number" id="amt" placeholder="लोन राशि (₹)" value="50000">
+            <input type="number" id="months" placeholder="कितने महीने?" value="36">
+            <input type="number" id="rate" placeholder="ब्याज दर (%)" value="10.5">
+            <button onclick="calc()" class="wa-btn" style="background:#1e40af;padding:16px">EMI देखें</button>
+            <div id="result">मासिक EMI: ₹ 0</div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p style="font-size:1.5rem">SMD Jan Sewa<br>Chittorgarh Road, Nimbahera, Rajasthan</ Rajasthan</p>
+        <p style="margin-top:15px;font-size:1.8rem">
+            <a href="https://wa.me/917240374755" style="color:#25d366"><i class="fab fa-whatsapp"></i> +91 72403 74755</a>
+        </p>
+    </div>
+</footer>
+
+<a href="https://wa.me/917240374755?text=नमस्ते%20SMD%20Jan%20Sewa" class="floating-wa">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+function calc(){
+    let p = parseFloat(document.getElementById('amt').value);
+    let n = parseFloat(document.getElementById('months').value);
+    let r = parseFloat(document.getElementById('rate').value)/12/100;
+    let emi = p * r * Math.pow(1+r,n) / (Math.pow(1+r,n)-1);
+    document.getElementById('result').innerHTML = "मासिक EMI: ₹ " + Math.round(emi);
+}
+</script>
+
+</body>
+</html>
